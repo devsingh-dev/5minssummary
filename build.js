@@ -568,3 +568,5 @@ function buildAll() {
 }
 
 buildAll();
+
+require('./append-sitemap.js');
